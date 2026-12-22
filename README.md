@@ -1,55 +1,96 @@
-Search index serving at Shopify. Computer science at UC Davis.
+<a href="https://adivsanklapur.netlify.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png" />
+    <img src="./assets/banner.webp" width="100%" alt="Adisesh Sanklapur. Search index serving at Shopify, computer science at UC Davis. A board of eight small isometric models, one for each project." />
+  </picture>
+</a>
 
-[Portfolio](https://adivsanklapur.netlify.app/) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/adivsanklapur/) &nbsp;&nbsp;&nbsp; [Email](mailto:adivenkatesh@ucdavis.edu)
+<p align="center">
+  <a href="https://adivsanklapur.netlify.app/"><b>Portfolio</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/adivsanklapur/"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="mailto:adivenkatesh@ucdavis.edu"><b>Email</b></a>
+</p>
 
-<br/>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://adivsanklapur.netlify.app/#router">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/router.png" />
+          <img src="./assets/router.webp" width="100%" alt="Inference router. Sends each prompt to the GPU that has already read it. 43% lower p99 latency, 79% cache hits, under 0.9 ms to route." />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/adiseshvsanklapur/High-Performance-LOB">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/book.png" />
+          <img src="./assets/book.webp" width="100%" alt="Order book. A C++20 matching engine where cancels stay fast. 23 million messages a second, 6.1 times faster cancels than std::map." />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://genaicreativity.org/icml2026/files/67/67_paper.pdf">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/paper.png" />
+          <img src="./assets/paper.webp" width="100%" alt="Output diversity, ICML 2026 workshop paper. Can a model learn variety from numbers? Base model 31.8 different nouns, teacher 55.8, light training 39.6, heavy training 36.8." />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/adiseshvsanklapur/Hypothesis-Driven-Equities">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/equities.png" />
+          <img src="./assets/equities.webp" width="100%" alt="Equities research. Three trading ideas tested, one held. Average correlation 0.80 for US stocks and 0.23 for emerging markets." />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/adiseshvsanklapur/AccessMapAI">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/map.png" />
+          <img src="./assets/map.webp" width="100%" alt="AccessMap. Routes around what a wheelchair can't cross, on a 3D map of the UC Davis campus. Top 3 at HackDavis 2026, under 300 ms a route." />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/adiseshvsanklapur/after-timeout">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rimwake.png" />
+          <img src="./assets/rimwake.webp" width="100%" alt="Rimwake. Five-on-five basketball in the browser, with a 60 Hz replayable simulation and WebRTC multiplayer." />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/adiseshvsanklapur/LLM-Inspector">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/inspector.png" />
+          <img src="./assets/inspector.webp" width="100%" alt="LLM Inspector. One model answers and another marks it. Runs locally on Ollama, on whole prompt sets." />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://adivsanklapur.netlify.app/#robot">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/robot.png" />
+          <img src="./assets/robot.webp" width="100%" alt="Robot navigation at Arcadia. Kalman filtering in C++ and ROS. 40% less navigation error, 25% less drift." />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-**Inference router.** Sends each prompt to the GPU that has already read it.
+- **Shopify**, software engineering intern, search index serving
+- **ARMS Lab, UC Davis**, AI systems researcher
+- **Pinpoint, Codelab Davis**, software developer
+- **Arcadia**, software engineering intern, robotics
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/router-dark.svg" />
-  <img src="./assets/router-light.svg" width="100%" alt="Simulated prompts being routed to four GPUs. Orange is a prompt being read, grey is the answer being written. Most prompts are already in memory." />
-</picture>
+C++, Python, SQL, TypeScript, PyTorch, vLLM, PostgreSQL, Docker, Kubernetes, AWS
 
-**−43%** p99 latency &nbsp;&nbsp;&nbsp; **79%** cache hits &nbsp;&nbsp;&nbsp; **<0.9 ms** to route &nbsp;&nbsp;&nbsp; C++20, vLLM<br/><sub>Orange is reading, grey is writing. Simulated.</sub>
-
-<br/>
-
-**[Order book](https://github.com/adiseshvsanklapur/High-Performance-LOB).** A C++20 matching engine where cancels stay fast.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/order-book-dark.svg" />
-  <img src="./assets/order-book-light.svg" width="100%" alt="Simulated order book over time. Sell orders in orange above, buy orders in blue below, trades as dots between them." />
-</picture>
-
-**23M** messages a second &nbsp;&nbsp;&nbsp; **6.1×** faster cancels than `std::map` &nbsp;&nbsp;&nbsp; **0** mismatches in 30M fuzzed messages<br/><sub>Orange sells, blue buys, dots are trades. Simulated.</sub>
-
-<br/>
-
-**[Output diversity](https://genaicreativity.org/icml2026/files/67/67_paper.pdf).** Can a model learn variety from numbers?
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/paper-dark.svg" />
-  <img src="./assets/paper-light.svg" width="100%" alt="100 answers from each model, grouped by noun. Base model: 31.8 different nouns, top five 46.8%. Teacher: 55.8 and 36.8%. Student with light training: 39.6 and 40.1%. Student with heavy training: 36.8 and 46.1%." />
-</picture>
-
-Sole author, ICML 2026 workshop<br/><sub>One dot is one answer, one column is one noun. Paper averages, slope filled in.</sub>
-
-<br/>
-
-**[AccessMap](https://github.com/adiseshvsanklapur/AccessMapAI).** Routes around what a wheelchair can’t cross.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/map-dark.svg" />
-  <img src="./assets/map-light.svg" width="100%" alt="Walking paths in Davis, California. A search spreads from A to B, a route is drawn, two spots are blocked and the route moves." />
-</picture>
-
-**Top 3** of 100+ teams, HackDavis 2026 &nbsp;&nbsp;&nbsp; **<300 ms** a route<br/><sub>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</sub>
-
-<br/>
-
-Also [Rimwake](https://github.com/adiseshvsanklapur/after-timeout), [equities research](https://github.com/adiseshvsanklapur/Hypothesis-Driven-Equities), [LLM Inspector](https://github.com/adiseshvsanklapur/LLM-Inspector).
-
-Experience at Shopify, ARMS Lab at UC Davis, Pinpoint and Arcadia.
-
-C++, Python, SQL, TypeScript, PyTorch, vLLM, PostgreSQL, Docker, Kubernetes, AWS.
+<sub>Large numbers are project results. The moving router, order book, game, scores and robot are simulated. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</sub>
