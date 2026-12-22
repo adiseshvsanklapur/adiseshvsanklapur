@@ -94,7 +94,7 @@
 - Index serving for Shopify search: the low-latency layer every query passes through.
 
 **ARMS Laboratory, UC Davis** · AI Systems Researcher · Mar 2026 – Now
-- Answer tolerance queries in **under 40 ms** by looking them up in SQL instead of calling an LLM.
+- Brought tolerance queries **under 40 ms** by looking them up in SQL instead of calling an LLM.
 - Built a Python FastAPI backend that maps SolidWorks part features to tolerance limits.
 - Wrote a C# SolidWorks service with a mock mode, so the pipeline also runs without a CAD workstation.
 
