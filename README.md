@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://adivsanklapur.netlify.app/#flagship">
+      <a href="https://github.com/adiseshvsanklapur/cache-aware-inference-router">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/router-dark.png" />
           <img src="./assets/router-light.png" width="100%" alt="Cache-Aware Inference Router: a C++20 reverse proxy that pins repeat prompts to the vLLM replica already holding their KV cache. Thread-safe prefix trie, 16-token minimum match, 5-minute prefix lifetime, 24 unit tests passing." />
