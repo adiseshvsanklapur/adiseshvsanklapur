@@ -52,10 +52,10 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://rimwake.adivsanklapur.workers.dev/play">
+      <a href="https://rimwake.com">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/rimwake-dark.png" />
-          <img src="./assets/rimwake-light.png" width="100%" alt="Rimwake, playable in the browser: five-on-five basketball with franchise seasons, a daily comeback, and online games against friends. 60 Hz seeded match simulation, 30 city teams with 210 players, 349 tests passing." />
+          <img src="./assets/rimwake-light.png" width="100%" alt="Rimwake, playable in the browser: five-on-five basketball with franchise seasons, a daily comeback, and online games against friends. 60 Hz seeded match simulation, 30 city teams with 210 players, 389 tests passing." />
         </picture>
       </a>
     </td>
